@@ -1,0 +1,74 @@
+<div class="sidebar-inner">
+  <div class="nav-list-wrapper">
+    <ng-scrollbar #scrollable track="all" pointerEventsMethod="scrollbar" visibility="hover"
+      class="ng-scrollbar-wrapper">
+      <ul class="nav-list main-list">
+        <li class="nav-list-item"  routerLink="dashboard" routerLinkActive="current-page" [routerLinkActiveOptions]="{exact: true}">
+          <a mat-button>
+            <em class="icon"><img src="../../../../../assets/images/sidebar-dashboard-icon-white.svg" alt="Dashboard"></em>
+            <em class="text">Dashboard</em>
+          </a>
+        </li>
+        <li class="nav-list-item has-menu" routerLinkActive="current-page">
+          <mat-accordion class="nav-dropdown" multi="false">
+            <mat-expansion-panel>
+              <mat-expansion-panel-header class="panel-title">
+                <mat-panel-title>
+                  <em class="icon"><img src="./assets/images/sidebar-form-control.svg" alt="Dashboard"></em>
+                  <em class="text">Project</em>
+                </mat-panel-title>
+              </mat-expansion-panel-header>
+
+              <ul class="nav-list sub-nav-list">
+                <li class="nav-list-item" routerLink="project/manage" routerLinkActive="current-page">
+                  <a mat-button (click)="openFormControlComponent('autocomplete')">Manage</a>
+                </li>
+                <li class="nav-list-item" routerLink="project/work-group" routerLinkActive="current-page">
+                  <a mat-button (click)="openFormControlComponent('autocomplete')">Work Groups</a>
+                </li>
+                <li class="nav-list-item" routerLinkActive="current-page">
+                  <a mat-button (click)="openFormControlComponent('autocomplete')">Work Backlog</a>
+                </li>
+
+                <li class="nav-list-item has-menu" routerLinkActive="current-page">
+                  <mat-accordion multi="false" class="nav-dropdown">
+                    <mat-expansion-panel>
+                      <mat-expansion-panel-header class="panel-title">
+                        <mat-panel-title>
+                          <em class="text">Work Items</em>
+                        </mat-panel-title>
+                      </mat-expansion-panel-header>
+
+                      <ul class="nav-list sub-nav-list">
+                        <li class="nav-list-item" routerLinkActive="current-page">
+                          <a mat-button (click)="openFormControlComponent('autocomplete')">Manage</a>
+                        </li>
+                      </ul>
+                    </mat-expansion-panel>
+                  </mat-accordion>
+                </li>
+              </ul>
+            </mat-expansion-panel>
+          </mat-accordion>
+        </li>
+        <li class="nav-list-item" routerLinkActive="current-page" [routerLinkActiveOptions]="{exact: true}">
+          <a mat-button [routerLink]="['/basic-form']"><em class="icon"><img
+                src="./assets/images/sidebar-basic-form.svg" alt="Basic Form"></em><em class="text">Basic
+              Form</em></a>
+        </li>
+        <li class="nav-list-item" routerLinkActive="current-page" [routerLinkActiveOptions]="{exact: true}">
+          <a mat-button [routerLink]="['/data-grid']"><em class="icon"><img
+            src="./assets/images/sidebar-data-grid.svg" alt="Data Grid"></em><em class="text">Data Grid</em></a>
+        </li>
+        <li class="nav-list-item" routerLinkActive="current-page" [routerLinkActiveOptions]="{exact: true}">
+          <a mat-button [routerLink]="['/text-editor']"><em class="icon"><img
+            src="./assets/images/edit-icon.svg" alt="Text Editor"></em><em class="text">Text-editor</em></a>
+        </li>
+        <li class="nav-list-item" routerLinkActive="current-page" [routerLinkActiveOptions]="{exact: true}">
+          <a mat-button [routerLink]="['/calendar']"><em class="icon"><img
+            src="../../../../assets/images/date-ic.svg" alt="Calendar"></em><em class="text">Calendar</em></a>
+        </li>
+      </ul>
+    </ng-scrollbar>
+  </div>
+</div>

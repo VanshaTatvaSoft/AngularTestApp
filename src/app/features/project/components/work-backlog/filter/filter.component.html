@@ -1,0 +1,35 @@
+<form [formGroup]="filterForm">
+  <div class="row mt-3 mb-2">
+    <div class="col-3">
+      <ts-dropdown [config]="filterFormConfig.workGroupDropDown"></ts-dropdown>
+    </div>
+    <div class="col-3">
+      <ts-dropdown [config]="filterFormConfig.typeDropDown"></ts-dropdown>
+    </div>
+    <div class="col-3">
+      <ts-dropdown [config]="filterFormConfig.statusDropDown"></ts-dropdown>
+    </div>
+    <div class="col-3">
+      <ts-input [config]="filterFormConfig.searchInputConfig"></ts-input>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-3">
+      <ts-dropdown [config]="filterFormConfig.severityDropDown"></ts-dropdown>
+    </div>
+    <div class="col-3">
+      <ts-dropdown [config]="filterFormConfig.resolutionDropDown"></ts-dropdown>
+    </div>
+    <div class="col-3">
+      <ts-dropdown [config]="filterFormConfig.labelDropDown"></ts-dropdown>
+    </div>
+    <div class="col-3  d-flex justify-content-start align-items-end">
+      <div class="me-2">
+        <ts-button [config]="searchBtnConfig"></ts-button>
+      </div>
+      <div class="me-2">
+        <ts-button [config]="resetBtnConfig"></ts-button>
+      </div>
+    </div>
+  </div>
+</form>

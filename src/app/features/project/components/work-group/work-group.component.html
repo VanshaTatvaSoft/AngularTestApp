@@ -1,0 +1,58 @@
+<div class="work-group-page">
+  <p>Project / {{projectName}}({{projectCode}})</p>
+  <h2>Work Group</h2>
+  <hr />
+  <div cdkDropList cdkDropListOrientation="horizontal" class="d-flex justify-content-start align-items-center mb-5" (cdkDropListDropped)="drop($event)">
+    @for (card of cardListData; track card) {
+    <div class="px-4" style="width: 20%; height: 70px;" cdkDrag>
+      <div class="card shadow-sm w-100 h-100">
+        <div class="card-body fs-4 d-flex justify-content-between align-items-center p-0"
+          [style.border-bottom]="'4px solid ' + card.color">
+          <div class="mx-3 my-2 text-dark-color w-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="fs-1" [appCountUp]="card.count">{{card.count}}</div>
+              <div>{{card.title}}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    }
+  </div>
+  <mat-tab-group mat-stretch-tabs="false" mat-align-tabs="start">
+    <mat-tab label="Avtice Work Groups">
+      <div class="mt-5">
+        <ts-data-grid [config]="workGroupTableConfig"></ts-data-grid>
+      </div>
+    </mat-tab>
+    <mat-tab label="Archived Work Group">
+      <div class="mt-5">
+        <ts-data-grid [config]="workGroupTableConfig"></ts-data-grid>
+      </div>
+    </mat-tab>
+    <hr>
+  </mat-tab-group>
+
+
+
+  <ng-template #statusBarTemplate let-data="data">
+    <div class="status-bar-container">
+      <div class="status-bar">
+        <div class="status-segment new" [style.width]="data.newPercentage"
+             [title]="'New: ' + data.newPercentage"></div>
+
+        <div class="status-segment in-progress" [style.width]="data.inProgressPercentage"
+             [title]="'In Progress: ' + data.inProgressPercentage"></div>
+
+        <div class="status-segment dev-complete" [style.width]="data.devCompletePrecentage"
+             [title]="'Dev Complete: ' + data.devCompletePrecentage"></div>
+
+        <div class="status-segment ready-test" [style.width]="data.readyTestPercentage"
+             [title]="'Ready for Test: ' + data.readyTestPercentage"></div>
+
+        <div class="status-segment closed" [style.width]="data.closePercentage"
+             [title]="'Closed: ' + data.closePercentage"></div>
+      </div>
+    </div>
+  </ng-template>
+</div>

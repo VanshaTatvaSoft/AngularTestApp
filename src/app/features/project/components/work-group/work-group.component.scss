@@ -1,0 +1,64 @@
+.work-group-page {
+  hr {
+    height: 2px;
+    background-color: var(--header-secondary-bg);
+    border: none;
+  }
+
+  .card{
+    background-color: var(--header-white-bg);
+    border: 1px solid var(--header-secondary-bg);
+    border-bottom: 0;
+    cursor: move;
+  }
+
+  .text-dark-color{
+    color: var(--datepickerTextColor);
+  }
+
+  .status-bar-container {
+    width: 100%;
+    padding: 4px 0;
+  }
+
+  .status-bar {
+    height: 12px;
+    background-color: #f0f0f0;
+    // border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    width: 100%;
+  }
+
+  .status-segment {
+    height: 100%;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    position: relative;
+
+    &:hover {
+      opacity: 0.9;
+      transform: scaleY(1.05);
+    }
+
+    &.new {
+      background-color: #FF9800;
+    }
+
+    &.in-progress {
+      background-color: #4CAF50;
+    }
+
+    &.dev-complete {
+      background-color: #2196F3;
+    }
+
+    &.ready-test {
+      background-color: #9C27B0;
+    }
+
+    &.closed {
+      background-color: #607D8B;
+    }
+  }
+}

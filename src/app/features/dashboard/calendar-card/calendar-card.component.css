@@ -1,0 +1,28 @@
+.card{
+  background-color: var(--header-white-bg);
+  border: 1px solid var(--header-secondary-bg);
+}
+
+.card-header{
+  background-color: var(--header-light-bg);
+  border-bottom: 0.5px solid var(--header-secondary-bg);
+  color: var(--datepickerTextColor);
+}
+
+.trainee_card{
+  background-color: #57B9FF;
+  border-radius: 5px;
+  width: 30px;
+  height: 10px;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.faculty_card{
+  background-color: #FFEF00;
+  border-radius: 5px;
+  width: 30px;
+  height: 10px;
+  display: inline-block;
+  margin-right: 5px;
+}

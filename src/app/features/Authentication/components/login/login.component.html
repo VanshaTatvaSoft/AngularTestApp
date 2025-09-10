@@ -1,0 +1,24 @@
+<div class="">
+  <form [formGroup]="loginForm">
+    <div class="mb-2">
+      <ts-input [config]="loginFormConfig.userName"></ts-input>
+    </div>
+    <div class="mb-2">
+      <ts-input [config]="loginFormConfig.password"></ts-input>
+    </div>
+    <div class="d-flex justify-content-between align-items-center flex-wrap">
+      <ts-checkbox [config]="loginFormConfig.rememberMe"></ts-checkbox>
+      <div>
+        <a routerLink="/forgot-password" class="text-decoration-none text-primary text-nowrap">Forgot your password?</a>
+      </div>
+    </div>
+    <div>
+      <ts-button [config]="loginBtnConfig"></ts-button>
+    </div>
+  </form>
+  <div>
+    <span class="fw-bold">Do not have account ?</span>
+    <a class="text-decoration-none text-primary ms-1"
+        routerLink="/register">Register Now</a>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+<div class="card-container" [ngClass]="bgClass">
+  <div class="card-header d-flex justify-content-between align-items-center">
+    <div class="d-flex justify-content-between align-items-center w-100">
+      <h5 class="ms-2 fs-3">{{ title }}</h5>
+      <div>
+        <i class="text-color-dark fs-3" *ngIf="icon" [class]="icon"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-body">
+    <ng-container *ngIf="contentTemplate"
+                  [ngTemplateOutlet]="contentTemplate"></ng-container>
+  </div>
+
+  <div class="card-footer" *ngIf="footerBtnText">
+    <button class="btn btn-sm btn-primary">
+      {{ footerBtnText }}
+    </button>
+  </div>
+</div>

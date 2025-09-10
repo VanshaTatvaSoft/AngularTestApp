@@ -1,0 +1,67 @@
+.manage-project-page {
+  hr {
+    height: 2px;
+    background-color: var(--header-secondary-bg);
+    border: none;
+  }
+
+  .red-square {
+    background-color: red;
+    height: 12px;
+    width: 12px;
+    display: inline-block;
+    margin-right: 5px;
+  }
+
+  .badge {
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    color: white;
+    display: inline-block;
+  }
+
+  .badge-monthly {
+    background-color: #4CAF50;
+  }
+
+  .badge-hourly {
+    background-color: #2196F3;
+  }
+
+  .badge-fixed {
+    background-color: #FF9800;
+  }
+
+  .status-inprogress {
+    background-color: #ffb14a;
+  }
+
+  .status-completed {
+    background-color: #ff5f4a;
+  }
+
+  .status-hold {
+    background-color: #6b21f3;
+  }
+
+  .status-dev-completed {
+    background-color: #21c2f3;
+  }
+
+  .status-unassigned {
+    background-color: #f321f3;
+  }
+
+  .card{
+    background-color: var(--header-white-bg);
+    border: 1px solid var(--header-secondary-bg);
+  }
+
+  .card-header{
+    background-color: var(--header-light-bg);
+    border-bottom: 0.5px solid var(--header-secondary-bg);
+    color: var(--datepickerTextColor);
+  }
+}

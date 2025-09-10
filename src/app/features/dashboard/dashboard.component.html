@@ -1,0 +1,81 @@
+<div class="">
+  <div class="row mb-3">
+    <div class="col-3">
+      <app-dashboard-card title="Work Log" icon="bi bi-clipboard" bgClass="bg-purple">
+        <ng-template #content>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex flex-column">
+              <div class="fs-5 text-color-dark">Total Hrs:</div>
+              <div class="fs-3 text-color-dark">{{totalHrs}}</div>
+            </div>
+            <div class="d-flex flex-column">
+              <div class="fs-5 text-color-dark">Work Log:</div>
+              <div class="fs-3 text-color-dark">{{workLog}}</div>
+            </div>
+            <div class="d-flex flex-column">
+              <div class="fs-5 text-color-dark">Rem. Hrs:</div>
+              <div class="fs-3 text-color-dark">{{remHrs}}</div>
+            </div>
+          </div>
+          <div class="d-flex justify-content-end">
+            <div class="text-color-dark">Pending days: <span class="worklog-pending-days">6</span></div>
+          </div>
+        </ng-template>
+      </app-dashboard-card>
+    </div>
+    <div class="col-3">
+      <app-dashboard-card title="Monthly Leaves" icon="bi bi-person-x" bgClass="bg-red">
+        <ng-template #content>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="d-flex flex-column">
+              <div class="fs-5 text-color-dark">Leaves</div>
+              <div class="fs-3 text-color-dark">0</div>
+            </div>
+            <div class="d-flex flex-column">
+              <div class="fs-5 text-color-dark">Full/Half</div>
+              <div class="fs-3 text-color-dark">0</div>
+            </div>
+            <div class="d-flex flex-column">
+              <div class="fs-5 text-color-dark">Total</div>
+              <div class="fs-3 text-color-dark">0</div>
+            </div>
+          </div>
+          <div class="d-flex justify-content-start">
+            <div class="text-color-dark">Dates:</div>
+          </div>
+        </ng-template>
+      </app-dashboard-card>
+    </div>
+    <div class="col-3">
+      <app-dashboard-card title="Quick Links" icon="bi bi-link-45deg" bgClass="bg-blue">
+        <ng-template #content>
+          <a href="#" class="text-color-dark">Self Attendance ↗</a>
+        </ng-template>
+      </app-dashboard-card>
+    </div>
+    <div class="col-3">
+      <app-dashboard-card title="News & Events"icon="bi bi-calendar"bgClass="bg-green"footerBtnText="Holiday List">
+      </app-dashboard-card>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-md-6">
+      <app-project-details-card></app-project-details-card>
+    </div>
+    <div class="col-md-6">
+      <app-work-items-card></app-work-items-card>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-4">
+      <app-anniversary-card></app-anniversary-card>
+    </div>
+    <div class="col-4">
+      <app-work-group-card></app-work-group-card>
+    </div>
+    <div class="col-4">
+      <app-calendar-card></app-calendar-card>
+    </div>
+  </div>
+</div>

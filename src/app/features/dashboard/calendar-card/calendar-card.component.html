@@ -1,0 +1,22 @@
+<div style="">
+  <div class="card shadow-sm w-100 h-100">
+    <div class="card-header fs-4">
+      Training Calendar
+    </div>
+    <div class="card-body p-5">
+      <div class="d-flex justify-content-end" style="margin-bottom: -22px;">
+        <div class="me-3"><span class="trainee_card"></span>Trainee</div>
+        <div><span class="faculty_card"></span>Faculty</div>
+      </div>
+      <ts-calendar [config]="calendarConfig"></ts-calendar>
+    </div>
+  </div>
+</div>
+
+<ng-template #tooltipTemplate let-event="event">
+  <div class="p-2" style="min-width: 150px;">
+    <strong>Event title - </strong>{{ event.title }}<br>
+    {{ event.extendedProps?.description }}<br>
+    <small>{{ event.extendedProps?.location }}</small>
+  </div>
+</ng-template>

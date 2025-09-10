@@ -1,0 +1,32 @@
+<div class="">
+  <form [formGroup]="registerForm">
+    <div class="mb-2">
+      <ts-input [config]="registerFormConfig.userName"></ts-input>
+    </div>
+    <div class="mb-2">
+      <ts-input [config]="registerFormConfig.userEmail"></ts-input>
+    </div>
+    <div class="mb-2">
+      <ts-input [config]="registerFormConfig.phoneNo"></ts-input>
+    </div>
+    <div class="mb-2">
+      <ts-input [config]="registerFormConfig.password"></ts-input>
+    </div>
+    <div class="mb-2">
+      <ts-input [config]="registerFormConfig.confirmPassword"></ts-input>
+      @if(registerForm.hasError('passwordsMismatch') && getControl('confirmPassword').touched && !registerForm.get('confirmPassword')?.errors?.['required']){
+        <mat-error class="text-danger fs-8">
+          Password and Confirm Password must match
+        </mat-error>
+      }
+    </div>
+    <div class="mb-1 d-flex justify-content-center align-items-center">
+      <div class="w-100 me-1">
+        <ts-button [config]="registerBtnConfig"></ts-button>
+      </div>
+      <div class="w-100">
+        <ts-button [config]="loginRedirectBtnConfig"></ts-button>
+      </div>
+    </div>
+  </form>
+</div>
