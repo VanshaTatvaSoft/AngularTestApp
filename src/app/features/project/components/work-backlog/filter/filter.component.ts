@@ -2,7 +2,6 @@ import { CommonModule } from '@angular/common';
 import { Component, OnInit } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
 import { TsInputComponent, TsInputConfig, TsInputType } from 'ts-components/form-controls/input';
-import { TsDataGrid, TsDataGridColumnConfig, TsDataGridComponent, TsDataGridFeatureConfig, TsDataGridFieldDataType, TsDataGridFieldType } from 'ts-components/grid';
 import { TsDropDownConfig, TsDropdownComponent } from 'ts-components/form-controls/dropdown';
 import { TsButtonComponent, TsButtonConfig } from 'ts-components/form-controls/button';
 

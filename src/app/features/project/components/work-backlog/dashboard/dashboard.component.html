@@ -1,1 +1,46 @@
-<h1>dashboard works!</h1>
+<div class="dashboard">
+  <div class="kanban-board d-flex justify-content-start align-items-top"  cdkDropListGroup>
+    @for (column of columns; track column; let i = $index) {
+      <div class="kanban-column d-flex flex-column justify-content-start align-items-center mx-2"
+      cdkDropList [cdkDropListData]="column.tasks" (cdkDropListDropped)="drop($event)">
+        <div class="column-header d-flex justify-content-between align-items-center w-100 mb-2">
+          <p class="fs-4">{{ column.title }}</p>
+          <span class="task-count p-3 text-dark-color {{ column.title }}-color">{{ column.tasks.length }}</span>
+        </div>
+        <div class="task-list d-flex flex-column justify-content-center align-items-center w-100 py-2">
+          @for (task of column.tasks; track task) {
+            <div class="task-card px-3 py-2 mb-3" cdkDrag>
+              <div class="primary-bar mb-2"></div>
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <div class="d-flex justify-content-center align-items-center">
+                  <i class="bi bi-card-checklist me-2 text-dark-color fs-2"></i>
+                  <a href="" class="text-primary fs-5">{{task.taskCode}}: {{task.title}}</a>
+                </div>
+                <div>
+                  <i class="bi bi-lock me-2 text-dark-color fs-3"></i>
+                </div>
+              </div>
+              <div class="dropdown mb-2">
+                <button class="btn dropdown-toggle btn-lg priority-dropdown fs-5 p-2" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="width: 70px;">
+                  {{task.priority}}
+                </button>
+                <ul class="dropdown-menu" style="width: 100px;">
+                  @for (priority of priorityOptions; track priority) {
+                    <li>
+                      <a class="dropdown-item fs-5" href="#" (click)="updatePriority(task, priority); $event.preventDefault()">
+                        {{ priority }}
+                      </a>
+                    </li>
+                  }
+                </ul>
+              </div>
+              <div class="name-container text-dark-color p-2">
+                {{task.name}}
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    }
+  </div>
+</div>

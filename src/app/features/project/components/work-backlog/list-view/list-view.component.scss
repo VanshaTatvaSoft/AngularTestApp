@@ -1,0 +1,40 @@
+.badge {
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  color: white;
+  display: inline-block;
+}
+
+.status-inprogress {
+  background-color: #ffb14a;
+}
+
+.status-ready-test {
+  background-color: #ff5f4a;
+}
+
+.status-new {
+  background-color: #6b21f3;
+}
+
+.status-dev-completed {
+  background-color: #21c2f3;
+}
+
+.status-closed {
+  background-color: #f321f3;
+}
+
+.priority-low {
+  background-color: #ff5f4a;
+}
+
+.priority-high {
+  background-color: #f321f3;
+}
+
+.priority-medium {
+  background-color: #21c2f3;
+}

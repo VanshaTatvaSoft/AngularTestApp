@@ -1,1 +1,6 @@
-<h1>work-log works!</h1>
+<ts-data-grid [config]="workLogTableConfig"></ts-data-grid>
+
+<ng-template #titleTemplate let-data="data">
+  <i class="bi bi-card-checklist me-2 text-dark-color fs-2"></i>
+  <a href="" class="text-primary text-nowrap fs-5">{{data.taskCode}}: {{data.title}}</a>
+</ng-template>

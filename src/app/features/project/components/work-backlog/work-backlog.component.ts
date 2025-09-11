@@ -7,6 +7,9 @@ import { ListViewComponent } from './list-view/list-view.component';
 import { WorkLogComponent } from './work-log/work-log.component';
 import { CommonModule } from '@angular/common';
 import { FilterComponent } from './filter/filter.component';
+import { MatDialog } from '@angular/material/dialog';
+import { openDailog } from '../../../../core/utils/dailogHelper';
+import { AddWorkItemComponent } from './add-work-item/add-work-item.component';
 
 @Component({
   selector: 'app-work-backlog',
@@ -28,7 +31,7 @@ export class WorkBacklogComponent implements OnInit {
   activeComponent: string = 'dashboard';
   showFilter: boolean = false;
 
-  constructor(private route: ActivatedRoute, private router: Router) {}
+  constructor(private route: ActivatedRoute, private router: Router, private dialog: MatDialog) {}
 
   ngOnInit(): void {
     this.route.queryParamMap.subscribe(params => {
@@ -72,7 +75,7 @@ export class WorkBacklogComponent implements OnInit {
       buttonText: 'Add Work Item',
       iconUrl: './assets/images/plus.svg',
       cssClasses: ['w-100','ms-3', 'custom-border-btn'],
-      callback: () => {}
+      callback: () => this.openAddWorkItemDailog()
     }
 
     this.groupByBtnConfig = {
@@ -125,4 +128,6 @@ export class WorkBacklogComponent implements OnInit {
       callback: () => this.onFilter()
     }
   }
+
+  openAddWorkItemDailog = () => openDailog(this.dialog, AddWorkItemComponent, '900px', '', '1000px').subscribe();
 }

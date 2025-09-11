@@ -1,0 +1,66 @@
+<h2 mat-dialog-title class="pb-0 text-dark-color">Add Work Item</h2>
+<form [formGroup]="addWorkItemForm">
+  <mat-dialog-content class="pt-2">
+    <div class="row">
+      <ts-input [config]="addWorkItemFormConfig.titleInputConfig"></ts-input>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <ts-dropdown [config]="addWorkItemFormConfig.workGroupDropdown"></ts-dropdown>
+      </div>
+      <div class="col-6">
+        <ts-dropdown [config]="addWorkItemFormConfig.workFlowDropDown"></ts-dropdown>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <ts-dropdown [config]="addWorkItemFormConfig.priorityDropDown"></ts-dropdown>
+      </div>
+      <div class="col-6">
+        <ts-dropdown [config]="addWorkItemFormConfig.statusDropDown"></ts-dropdown>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <ts-date-picker [config]="addWorkItemFormConfig.startDateInputConfig"></ts-date-picker>
+      </div>
+      <div class="col-6">
+        <ts-date-picker [config]="addWorkItemFormConfig.endDateInputConfig"></ts-date-picker>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <ts-input [config]="addWorkItemFormConfig.originalEstInputConfig"></ts-input>
+      </div>
+      <div class="col-6">
+        <ts-dropdown [config]="addWorkItemFormConfig.assignedToDropdown"></ts-dropdown>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <ts-input [config]="addWorkItemFormConfig.realEstInputConfig"></ts-input>
+      </div>
+      <div class="col-6">
+        <ts-dropdown [config]="addWorkItemFormConfig.repotedByDropDown"></ts-dropdown>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <ts-dropdown [config]="addWorkItemFormConfig.subProjectDropDown"></ts-dropdown>
+      </div>
+      <div class="col-6">
+        <ts-dropdown [config]="addWorkItemFormConfig.labelDropDropDown"></ts-dropdown>
+      </div>
+    </div>
+    <div class="row mt-2">
+      <p>Description</p>
+      <ts-text-editor [config]="addWorkItemFormConfig.descInputConfig"></ts-text-editor>
+    </div>
+  </mat-dialog-content>
+  <mat-dialog-actions align="end">
+    <span class="me-2">
+      <ts-button [config]="submitBtnConfig"></ts-button>
+    </span>
+    <ts-button [config]="cancelBtnConfig"></ts-button>
+  </mat-dialog-actions>
+</form>
